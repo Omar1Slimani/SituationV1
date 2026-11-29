@@ -1,6 +1,6 @@
 
 // ⚠️ Remplacez par l'URL de votre Web App (doit finir par /exec)
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw8Muv5P_KO43AYuecXPpoLh24cqvp3qQfJnIbjtatjxHyohcfWyTxMu3D17DCmJm0OAQ/exec";
+const GOOGLE_SCRIPT_URL = "";
 
 const groups=[
  {title:"Installations",items:["G-DEG","G-IAM","RTC-DEG","RTC-IAM"]},
